@@ -1,0 +1,31 @@
+MATEK 2 FELKÉSZÍTŐ – offline tanulóapp
+=====================================
+
+LAPTOP (Fedora / Windows)
+  Csomagold ki a mappát, és nyisd meg az index.html-t böngészőben (dupla kattintás).
+  Internet nem kell. A haladás az adott böngészőben tárolódik.
+
+IPHONE (egyszeri beállítás, utána offline)
+  Az iPhone csak webcímről enged offline appot telepíteni, ezért egyszer fel kell tölteni:
+  1. github.com → új repository (pl. "matek2"), Public.
+  2. "Add file" → "Upload files": húzd be a mappa ÖSSZES fájlját (nem a mappát, hanem a tartalmát).
+  3. Settings → Pages → Branch: main, mappa: / (root) → Save. Pár perc múlva kapsz egy címet:
+     https://<felhasználónév>.github.io/matek2/
+  4. iPhone-on Safariban nyisd meg ezt a címet → Megosztás → "Főképernyőhöz adás".
+  5. Repülő módban indítsd el az ikonról: ha betölt, kész, működik offline.
+  Megjegyzés: a GitHub Pages oldal nyilvános (csak a tanulókártyák vannak rajta).
+
+FRISSÍTÉS (új anyag)
+  Új verziónál a content.js, app.js és sw.js fájlokat kell lecserélni (GitHubon újra feltölteni).
+  Az iPhone-on nyisd meg az appot interneten: megjelenik az "Új verzió érhető el" gomb.
+  A haladás megmarad.
+
+HALADÁS ÁTVITELE laptop ↔ telefon
+  Beállítások → Export → Másolás, a másik eszközön Beállítások → beillesztés → Import.
+
+FÁJLOK
+  index.html  – felület
+  content.js  – a tananyag (kérdések, képletek, tételsor) – ezt bővítjük
+  app.js      – működés
+  sw.js       – offline gyorsítótár
+  manifest.webmanifest, *.png – telepítéshez, ikonok
